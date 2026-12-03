@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
 
     public int vidasMax = 3;
     public int vidas = 3;
+    public TextMeshProUGUI vidasText;
 
     void Awake()
     {
@@ -24,6 +25,7 @@ public class GameManager : MonoBehaviour
     {
         if (scoreText != null)
             scoreText.text = "Puntaje: " + score;
+        ActualizarVidas();
     }
 
     public void AddScore(int amount)
@@ -35,15 +37,21 @@ public class GameManager : MonoBehaviour
     public void SumarVida(int cantidad)
     {
         vidas = Mathf.Min(vidas + cantidad, vidasMax);
-        Debug.Log("Vidas: " + vidas);
+        ActualizarVidas();
     }
 
     public void PerderVida(int cantidad)
     {
         vidas -= cantidad;
-        Debug.Log("Vidas: " + vidas);
+        ActualizarVidas();
         if (vidas <= 0)
             GameOver();
+    }
+
+    void ActualizarVidas()
+    {
+        if (vidasText != null)
+            vidasText.text = "Vidas: " + Mathf.Max(vidas, 0);
     }
 
     public void GameOver()
