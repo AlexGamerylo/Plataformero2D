@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Enemigo que camina de lado a lado y le quita vida al jugador al tocarlo.
+/// <summary>Enemigo que camina de lado a lado y rebota al chocar con el jugador o una pared.</summary>
 public class Enemigo : MonoBehaviour
 {
     public float velocidad = 1.5f;
@@ -50,9 +50,8 @@ public class Enemigo : MonoBehaviour
     {
         if (choque.collider.CompareTag("Player"))
         {
-            // Avisa al jugador; si todavía no tiene un método RecibirDanio(int) no pasa nada.
+            // TODO: el jugador no tiene RecibirDanio(int), así que el golpe no quita vida (issue #4)
             choque.collider.SendMessage("RecibirDanio", danio, SendMessageOptions.DontRequireReceiver);
-            Debug.Log("El enemigo golpeó al jugador: -" + danio + " de vida");
             direccion = -direccion;
         }
         else if (Mathf.Abs(choque.GetContact(0).normal.x) > 0.5f)

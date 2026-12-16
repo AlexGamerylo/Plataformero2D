@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Coleccionable que suma puntos al tocarlo y desaparece.</summary>
 public class Collectible : MonoBehaviour
 {
     public int points = 10;

@@ -34,8 +34,8 @@ git clone https://github.com/AlexGamerylo/Plataformero2D.git
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 8 |
-| Issues/PRs fusionados | 1/1 issues · 2/2 PRs |
+| Commits totales | 11 |
+| Issues/PRs fusionados | 2/3 issues · 3/3 PRs |
 | Cobertura de pruebas | 0 % |
 | Última actualización | 2026-12-16 |
 

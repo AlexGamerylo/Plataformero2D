@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Quita una vida y suena un choque al tocar un objeto con la etiqueta Obstacle.</summary>
 public class PlayerCollision : MonoBehaviour
 {
     public AudioSource audioSource;
