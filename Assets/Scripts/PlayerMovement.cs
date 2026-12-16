@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Movimiento lateral, salto y animación del jugador.</summary>
 public class PlayerMovement : MonoBehaviour
 {
     public float speed = 5f;
@@ -25,7 +26,7 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = Input.GetAxisRaw("Horizontal");
 
-        // Voltear personaje según la dirección
+        // Se voltea con la escala para que el sprite y sus hijos giren juntos
         if (moveInput > 0)
         {
             transform.localScale = new Vector3(1, 1, 1);
@@ -46,6 +47,7 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isJumping", !isGrounded);
     }
 
+    // La velocidad se aplica en FixedUpdate porque es física; la entrada se lee en Update para no perder pulsaciones
     void FixedUpdate()
     {
         rb.linearVelocity = new Vector2(moveInput * speed, rb.linearVelocity.y);

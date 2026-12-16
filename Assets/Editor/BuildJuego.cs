@@ -3,11 +3,12 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-// Revisa la escena y genera el .exe desde el menu o desde la linea de comandos.
+/// <summary>Revisa la escena y genera el .exe desde el menú o desde la línea de comandos.</summary>
 public static class BuildJuego
 {
     const string Escena = "Assets/Scenes/Nivel1.unity";
 
+    /// <summary>Comprueba coleccionables, GameManager y música; lanza una excepción si falta algo.</summary>
     [MenuItem("Plataformero/Revisar escena")]
     public static void Revisar()
     {
@@ -40,6 +41,7 @@ public static class BuildJuego
         Debug.Log("[Revision] Todo OK");
     }
 
+    /// <summary>Revisa la escena y genera Build/Plataformero2D/Plataformero2D.exe.</summary>
     [MenuItem("Plataformero/Generar build Windows")]
     public static void Build()
     {

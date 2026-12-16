@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Coleccionable que le suma vida al jugador.
+/// <summary>Coleccionable que le suma vida al jugador, sin pasar del máximo.</summary>
 public class Corazon : MonoBehaviour
 {
     public int vidaQueCura = 1;
