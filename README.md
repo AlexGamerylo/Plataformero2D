@@ -8,14 +8,14 @@
 
 ## Capturas / Demo
 
-![Vista principal](docs/screenshots/main.png)
+![Nivel 1 con enemigos y coleccionables](docs/screenshots/main.png)
 
 ## Funcionalidad
 
-- [x] Escena 2D con tilemap y movimiento del jugador [Commit](https://github.com/AlexGamerylo/Plataformero2D/commit/0945595)
-- [x] Personaje con animaciones de caminar y saltar [Commit](https://github.com/AlexGamerylo/Plataformero2D/commit/4a8b34e)
-- [x] Vidas, puntaje, sonidos y pantalla de Game Over [Commit](https://github.com/AlexGamerylo/Plataformero2D/commit/7611c3c)
-- [x] Coleccionables, música de fondo y build del juego [Commit](https://github.com/AlexGamerylo/Plataformero2D/commit/f2dd343)
+- [x] Escena 2D con tilemap y movimiento del jugador [Commit](https://github.com/AlexGamerylo/plataformero-2d/commit/0945595)
+- [x] Personaje con animaciones de caminar y saltar [Commit](https://github.com/AlexGamerylo/plataformero-2d/commit/4a8b34e)
+- [x] Vidas, puntaje, sonidos y pantalla de Game Over [Commit](https://github.com/AlexGamerylo/plataformero-2d/commit/7611c3c)
+- [x] Coleccionables, música de fondo y build del juego [Commit](https://github.com/AlexGamerylo/plataformero-2d/commit/f2dd343)
 
 ## Tecnologías
 
@@ -24,7 +24,7 @@
 ## Ejecución
 
 ```bash
-git clone https://github.com/AlexGamerylo/Plataformero2D.git
+git clone https://github.com/AlexGamerylo/plataformero-2d.git
 # abrir la carpeta desde Unity Hub con Unity 6000.6.8f1
 # abrir Assets/Scenes/Nivel1.unity y presionar Play
 # controles: A/D o flechas para moverse, Espacio para saltar
