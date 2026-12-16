@@ -1,6 +1,10 @@
 # Plataformero 2D
 
-**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+- [Jeremy Llerena](https://github.com/AlexGamerylo)
 
 ## Capturas / Demo
 
@@ -30,14 +34,14 @@ git clone https://github.com/AlexGamerylo/Plataformero2D.git
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 6 |
-| Issues/PRs fusionados | 1/1 |
+| Commits totales | 8 |
+| Issues/PRs fusionados | 1/1 issues · 2/2 PRs |
 | Cobertura de pruebas | 0 % |
-| Última actualización | 2026-12-10 |
+| Última actualización | 2026-12-16 |
 
-## Reflexión y Aprendizajes
+## Retrospectiva y Aprendizajes
 
-- Habilidades desarrolladas: física 2D con Rigidbody2D, animaciones con Animator y una interfaz con puntaje y vidas.
-- Qué funcionó bien: un `GameManager` que concentra puntaje, vidas y Game Over.
-- Qué se podría mejorar: agregar más niveles y un menú de inicio.
-- Conceptos clave aplicados de la materia: C# orientado a objetos, eventos de colisión y ciclo de vida de `MonoBehaviour` (`Update`, `OnCollisionEnter2D`).
+- **Habilidades desarrolladas:** física 2D con Rigidbody2D, animaciones con Animator y una interfaz con puntaje y vidas.
+- **Qué funcionó bien:** un `GameManager` que concentra puntaje, vidas y Game Over.
+- **Qué se podría mejorar:** agregar más niveles y un menú de inicio.
+- **Conceptos técnicos clave aplicados:** C# orientado a objetos, eventos de colisión y ciclo de vida de `MonoBehaviour` (`Update`, `OnCollisionEnter2D`).
